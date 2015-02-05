@@ -1,6 +1,6 @@
-                                             Velkommen til vores Github.
+                                       Velkommen til vores Github.
 
-                                      Her er Teamplayer51 ejer, og Casper med-ejer.
+                               Her er Teamplayer51 ejer, og Casper med-ejer.
 
 # Regler
 Her er visse regler når man leger rundt med kodning.
