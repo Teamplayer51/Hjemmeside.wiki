@@ -1,8 +1,8 @@
                                              Velkommen til vores Github.
 
-                 ## PIK OG PATTER                     Her er Teamplayer51 ejer, og Casper med-ejer.
+                                      Her er Teamplayer51 ejer, og Casper med-ejer.
 
-# Regler
+# PIK OG PATTER
 Her er visse regler når man leger rundt med kodning.
 
 Foreksempel er J.son kodning Teamplayer51s opgave, men hvis du kan finde ud af j.son, må du godt hjælpe til.
