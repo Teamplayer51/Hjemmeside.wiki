@@ -11,4 +11,4 @@ Casper hjælper med teamplayer51 med vedligeholde deres github. Ved at finde fej
 
 
 ## Links til vores ting
-[[https://github.com/Teamplayer51/Hjemmeside/wiki]]
+[[https://github.com/Teamplayer51/Hjemmeside/wiki Wiki]]
