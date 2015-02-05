@@ -4,7 +4,7 @@
                                       Casper med-ejer.
 
 # Regler
-Her er visse regler når man leger rundt med kodning.
+Her er visse regler når man leger rundt med kodning i vores github.
 
 Foreksempel er J.son kodning Teamplayer51s opgave, men hvis du kan finde ud af j.son, må du godt hjælpe til.
 
